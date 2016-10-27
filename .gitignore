@@ -32,3 +32,5 @@ public/examples/_016_forms/cache
 behat
 vendor/guzzlehttp/guzzle
 vendor/psr/log
+config.bat
+node_modules
